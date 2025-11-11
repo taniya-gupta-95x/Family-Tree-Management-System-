@@ -1,4 +1,4 @@
-# Family-Tree-Management-System- (Python Project)
+# Family-Tree-Management-System (Python Project)
 A Python-based Family Tree Generator built using OOP concepts — add, manage, and visualize family relationships easily.
 
 A simple yet powerful **Family Tree Generator** built using Python and Object-Oriented Programming (OOP) concepts.  
